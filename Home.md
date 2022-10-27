@@ -1,23 +1,7 @@
 # Welcome to the oqs-provider wiki!
 
-This set of pages is to provide helpful information otherwise only accessible by reading the source code.
+oqsprovider is an OpenSSL3 provider adding post-quantum or quantum-safe algorithms to the suite of algorithms used by OpenSSL. Implementations of KEM and signature algorithms are provided with the aim to completely mirror all functional capabilities of classic cryptographic algorithms that do not have protection against theoretical capabilities of future quantum computers.
 
-## Debugging
+See the Wiki side bar for topics of interest.
 
-`oqsprovider` can be made to output extensive traces of its operation when built in "Debug" configuration.
 
-### Setup
-
-Run `cmake` with "-DCMAKE_BUILD_TYPE=Debug" set. See [fullbuild.sh](https://github.com/open-quantum-safe/oqs-provider/blob/2c23b955fe27d46b539da258cf997213c6f57698/scripts/fullbuild.sh#L31-L32) script for an example how/where to add this option.
-
-### Environment variables
-
-Debug output level can be controlled by (selectively) setting one or several of the following environment variables, e.g., via `export OQSPROV=1`.
-
-* OQSPROV: General provider (registration) output
-* OQSKM: Key management operations
-* OQSKEY: Operations on key material
-* OQSSIG: Signature operations
-* OQSKEM: KEM operations
-* OQSDEC: Decode operations
-* OQSENC: Encode operations
