@@ -32,4 +32,4 @@ A complete end-to-end interop test doing (PQ-)server auth can be done using http
 
 `wget https://test.openquantumsafe.org/CA.crt && echo "GET /" | openssl s_client -connect test.openquantumsafe.org:6145 -groups kyber512 -CAfile CA.crt`
 
-This command verifies a dilithium2 server cert via a classic RSA cert (retrieved via the wget command) (by way of a PQ KEM handshake using kyber512). Changing OIDs will cause errors as this server only provides PQ&hybrid certificates as listed as default on https://github.com/open-quantum-safe/oqs-provider/blob/main/ALGORITHMS.md and assigned as per https://test.openquantumsafe.org/assignments.json.
+This command verifies a dilithium2 server cert signed by a classic RSA cert (retrieved via the wget command) (by way of a PQ KEM handshake using kyber512). Changing OIDs will cause errors as this server only provides PQ&hybrid certificates(' OIDs) as listed as default on https://github.com/open-quantum-safe/oqs-provider/blob/main/ALGORITHMS.md and assigned as per https://test.openquantumsafe.org/assignments.json.
