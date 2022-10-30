@@ -1,4 +1,4 @@
-# Interoperability
+# Specifications
 
 ## https://datatracker.ietf.org/doc/html/draft-ietf-tls-hybrid-design-00
 
@@ -11,6 +11,8 @@ This more recent RFC draft calls for Dilithium private keys to only optionally c
 ### NOPUBKEY_IN_PRIVKEY
 
 Setting this `cmake` build variable to "ON" eliminates public key components from PKCS#8 files. A provider binary built with this capability is denoted by the added "-nopub" designation in its version information. This can be displayed for example by running `openssl list -providers -provider oqsprovider`.
+
+# Interop test software 
 
 ## IETF 115 hackathon
 
