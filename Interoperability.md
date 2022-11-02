@@ -16,6 +16,8 @@ Setting this `cmake` build variable to "ON" eliminates public key components fro
 
 When setting this environment variable public keys are additionally (beyond the standardized BIT STRING encoding as per [RFC5280](https://www.rfc-editor.org/rfc/rfc5280)) wrapped in an OCTET STRING also as per the draft RFC.
 
+Setting any of these variables breaks interoperability with [oqs-openssl111](https://github.com/open-quantum-safe/openssl).
+
 # Interop test software 
 
 ## IETF 115 hackathon
