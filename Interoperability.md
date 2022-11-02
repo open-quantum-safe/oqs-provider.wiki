@@ -12,6 +12,10 @@ This more recent RFC draft calls for Dilithium private keys to only optionally c
 
 Setting this `cmake` build variable to "ON" eliminates public key components from PKCS#8 files. A provider binary built with this capability is denoted by the added "-nopub" designation in its version information. This can be displayed for example by running `openssl list -providers -provider oqsprovider`.
 
+### DRAFT_MASSIMO_LAMPS_PQ_SIG_CERTIFICATES_00
+
+When setting this environment variable public keys are additionally (beyond the standardized BIT STRING encoding as per [RFC5280](https://www.rfc-editor.org/rfc/rfc5280)) wrapped in an OCTET STRING also as per the draft RFC.
+
 # Interop test software 
 
 ## IETF 115 hackathon
