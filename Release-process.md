@@ -9,6 +9,6 @@ Steps to perform a release
 - Complete generated notes with high-level release description; do not yet click on "Publish release"
 - Copy full release description to the top of `RELEASES.md`
 - Add and commit this documentation-only update (with "[skip ci]" mark) to `main` branch
-- Retrieve binary artifacts where generated from latest github "Actions" runs (Windows, MacOS) and attach to release
+- Retrieve binary artifacts where generated from latest github "Actions" runs (Windows .dll, MacOS .dylib, Linux .deb) and attach to release
 - In `github` release UI only now click on "Publish release" (best only in Draft mode so others can comment before finally marking release as final)
 
