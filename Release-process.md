@@ -3,6 +3,7 @@ Steps to perform a release
 - If doing a release together with a `liboqs` release, run `python3 oqs-template/generate.py`: if code changes become visible, be sure to do a PR with this before the release
 - If doing a release independent of a `liboqs` release, be sure to be able to generate code from the stated supported `liboqs` release "a.b.c" (by running `LIBOQS_BRANCH=a.b.c ./scripts/fullbuild.sh -F && ./scripts/runtests.sh -V`)
 - Check all CI tests pass
+- Check `./scripts/release-test.sh` passes on latest `openssl` and supported/latest `liboqs` release(s)
 - Update "OQSPROVIDER_VERSION_TEXT" in `CMakeLists.txt`
 - Open `github` release UI by clicking on "Releases" and "Draft a new release"
 - Select release tag matching contents of `OQSPROVIDER_VERSION_TEXT` and click "Generate release notes"
