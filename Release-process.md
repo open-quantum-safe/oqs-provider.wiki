@@ -10,7 +10,7 @@ Steps to perform a release
 - Select release tag matching contents of `OQSPROVIDER_VERSION_TEXT` and click "Generate release notes"
 - Complete generated notes with high-level release description; do not yet click on "Publish release"
 - Copy full release description to the top of `RELEASES.md`
-- Add and commit this update to `main` branch
+- Add and commit this update to `main` branch ([clearing all caches in Actions recommended](https://github.com/open-quantum-safe/oqs-provider/actions/caches)).
 - Retrieve binary artifacts where generated from latest github "Actions" runs (Windows .dll, MacOS .dylib, Linux .deb) and attach to release
 - In `github` release UI only now click on "Publish release" (best only in Draft mode so others can comment before finally marking release as final)
 - Upgrade "OQSPROVIDER_VERSION_TEXT" in `CMakeLists.txt` to "-dev" version for continued development
