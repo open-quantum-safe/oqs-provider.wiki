@@ -20,3 +20,7 @@ The following instructions assume that you have sufficient permissions to draft 
 - After this is done, CI will again trigger downstream creation of integration docker images, e.g., `curl` and `nginx` in the oqs-demos sub project. It is highly advisable that the images created at this moment are suitably tagged with the same release version.
 - Next, upgrade "OQSPROVIDER_VERSION_TEXT" in `CMakeLists.txt` to next "-dev" version for continued development. 
 - Again, as maintainers don't have admin privileges, create yet another PR with this targeting `main`. After this has been approved and landed, development (PRs) can commence as usual; note that the docker images will be automatically re-created and the specific version matching the release ID will be over-written (unless tagged as per the previous step). Automation for this would be desirable.
+
+# Website updates
+
+After the release, create a pull request for the [OQS website](https://github.com/open-quantum-safe/www) updating the [version log](https://github.com/open-quantum-safe/www/blob/main/applications/tls.md) and adding a news item to the [front page](https://github.com/open-quantum-safe/www/blob/main/index.md)
