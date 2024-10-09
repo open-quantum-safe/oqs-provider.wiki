@@ -10,8 +10,8 @@ The following instructions assume that you have sufficient permissions to draft 
 - Update supported `liboqs` version in CI binary generator files in ".github/workflows" for Linux, MacOS, Windows (if only a specific `liboqs` version is to be supported, rather than "main", e.g., in case of security hotfix in `liboqs`)
 - Open `github` release UI by clicking on "Releases" and "Draft a new release".
 - Select release tag matching contents of `OQSPROVIDER_VERSION_TEXT` and click "Generate release notes".
-- Complete generated notes with high-level release description; do not yet click on "Publish release".
-- Copy full release description to the top of `RELEASES.md`.
+- Complete generated notes with high-level release description making the sure the CMakelists version number, git tag name, and release notes version numbers all match; do not yet click on "Publish release".
+- Copy full release description to the top of `RELEASES.md`; delete the latest entry to `RELEASES.md` and repeat the process as often as necessary upon subsequent edits to the description.
 - Add and commit this update to a PR branch ([clearing all caches in Actions recommended](https://github.com/open-quantum-safe/oqs-provider/actions/caches)) targeting `main`.
 - Create and publish a release candidate pre-release in the GitHub release UI with the tag `x.y.z-rc1` (e.g., `0.6.1-rc1`). "rc1" should be bumped to "rc2", "rc3", etc. if multiple release candidates are required (all on the same PR branch).
 - A minimal RC acceptance condition is that `nginx` and `curl` images build and interoperate OK (part of automated CI downstream testing).
