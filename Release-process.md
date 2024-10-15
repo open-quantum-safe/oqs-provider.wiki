@@ -17,7 +17,7 @@ The following instructions assume that you have sufficient permissions to draft 
 - Copy full release description to the top of `RELEASES.md`; delete the latest entry to `RELEASES.md` and repeat the process as often as necessary upon subsequent edits to the description.
 - Add and commit this update to a PR branch ([clearing all caches in Actions recommended](https://github.com/open-quantum-safe/oqs-provider/actions/caches)) targeting `main`.
 - Create and publish a release candidate pre-release in the GitHub release UI with the tag `x.y.z-rc1` (e.g., `0.6.1-rc1`). "rc1" should be bumped to "rc2", "rc3", etc. if multiple release candidates are required (all on the same PR branch).
-- A minimal RC acceptance condition is that `nginx` and `curl` images build and interoperate OK (part of automated CI downstream testing).
+- A minimal RC acceptance condition is that `nginx` and `curl` images build and interoperate OK (part of automated CI downstream testing); a more complete acceptance condition is that [the `openssl` external test integration passes](https://github.com/openssl/openssl/blob/master/test/recipes/95-test_external_oqsprovider.t).
 - When the release candidate is ready for release (usually agreed upon by consensus in an OQS meeting), remove all "rc" references from the PR branch and request PR approval
 - After this PR has been approved and landed, create and publish the final release targeting this commit in "main"
 - After this is done, CI will again trigger downstream creation of integration docker images, e.g., `curl` and `nginx` in the oqs-demos sub project. It is highly advisable that the images created at this moment are suitably tagged with the same release version.
